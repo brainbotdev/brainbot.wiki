@@ -1,0 +1,42 @@
+**Welcome to the BrainBot wiki!**
+
+Below is a list of all the commands BrainBot currently understands.
+
+# Commands
+## For everyone
+### `!commands`
+Find your way back to this page
+
+### `!evaluate <arguments>`
+Evaluate a math expression
+
+#### Arguments
+The first argument for this command should always be the expression to evaluate. If the expression contains variables, a value should be given for each one as a separate argument, in order from left to right in the expression.
+
+If multiple arguments are given, they should be separated by semicolons.
+
+#### Examples
+```txt
+!evaluate 2+3
+Out: 5
+```
+```txt
+!evaluate y+x+y; 3; 2
+Out: 8 (3+2+3)
+```
+
+### `!intro`
+Learn a bit about the bot
+
+### `!topic`
+Get a random conversation starter
+
+### `!version`
+Show the currently running version of the bot
+
+## For bot admins
+### `!restart`
+Restart the bot
+
+### `!shutdown`
+Shut down the bot
