@@ -28,6 +28,9 @@ Out: 8 (3+2+3)
 ### `!intro`
 Learn a bit about the bot
 
+### `!repeat <text>`
+Make the bot say `<text>`
+
 ### `!topic`
 Get a random conversation starter
 
