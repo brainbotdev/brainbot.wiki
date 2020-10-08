@@ -44,6 +44,9 @@ Translate some text into another language
 Show the currently running version of the bot
 
 ## For bot admins
+### `!pull`
+Pull the latest changes from GitHub
+
 ### `!restart`
 Restart the bot
 
