@@ -34,6 +34,12 @@ Make the bot say `<text>`
 ### `!topic`
 Get a random conversation starter
 
+### `!translate <language> <text>`
+Translate some text into another language
+
+#### Arguments
+`<language>` should be a two-letter language code ([ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) and `<text>` should be whatever text you'd like to translate.
+
 ### `!version`
 Show the currently running version of the bot
 
