@@ -6,8 +6,8 @@ You can take a look at [`brainbot.ini.example`](https://github.com/brainbotdev/b
 
 ### `tell_me_to`
 
-The cooldown in seconds shared by the "someone tell me to" auto-response and the `!repeat` command
+The cooldown in seconds shared by the "someone tell me to" auto-response and the `!repeat` command (default: 200)
 
 ### `topic`
 
-The cooldown in seconds for the `!topic` command
+The cooldown in seconds for the `!topic` command (default: 100)
