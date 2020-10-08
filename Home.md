@@ -52,7 +52,3 @@ Restart the bot
 
 ### `!shutdown`
 Shut down the bot
-
----
-
-![View counter](https://profile-counter.glitch.me/bsoyka-brainbot/count.svg)
