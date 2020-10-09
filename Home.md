@@ -28,6 +28,9 @@ Out: 8 (3+2+3)
 ### `!intro`
 Learn a bit about the bot
 
+### `!phon <text>`
+Convert `<text>` into its phonetic spelling
+
 ### `!repeat <text>`
 Make the bot say `<text>`
 
