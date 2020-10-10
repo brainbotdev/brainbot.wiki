@@ -1,1 +1,0 @@
-# View count: ![View counter](https://profile-counter.glitch.me/bsoyka-brainbot/count.svg)
